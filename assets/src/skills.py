@@ -1,8 +1,8 @@
 """Build the README's technical-skillset tables from one list.
 
 Every technology appears once. Badge colour carries one meaning:
-    green background    used in the owner's public repositories
-    charcoal background part of the wider AI engineering stack
+    blue background     used in the owner's public repositories
+    slate background    part of the wider AI engineering stack
 Logos come from Simple Icons via Shields.io; where Simple Icons has no logo,
 the badge is text-only in the same style.
 
@@ -11,7 +11,7 @@ usage:
 """
 from urllib.parse import quote
 
-CORE_BG, ECO_BG, LIGHT = "1E4D2B", "1F241E", "E9ECE3"
+CORE_BG, ECO_BG, LIGHT = "1F5FAF", "161B26", "E7ECF4"
 
 # (label, simple-icons slug or None, brand hex or None, used_in_repos)
 T = lambda label, slug=None, hexcol=None, core=False: (label, slug, hexcol, core)

@@ -1,7 +1,7 @@
 """Static fallback for the contribution snake.
 
 Reads the public contribution calendar from github.com and writes two still
-SVG grids (dark and light) in the same green palettes and dot geometry the
+SVG grids (dark and light) in the same blue palettes and dot geometry the
 snake workflow uses. Standard library only. Real data only: nothing is
 invented or adjusted.
 
@@ -17,8 +17,8 @@ USER, OUT = sys.argv[1], sys.argv[2]
 
 # Keep in sync with .github/workflows/snake.yml
 PALETTES = {
-    "dark": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"],
-    "light": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
+    "dark": ["#161b22", "#0c2d6b", "#1b4f9e", "#3a7be0", "#79b3ff"],
+    "light": ["#ebedf0", "#b9d4fb", "#6fa4f0", "#2f6dd0", "#123f8c"],
 }
 CELL, DOT, RADIUS = 16, 12, 2  # snk's default geometry
 
