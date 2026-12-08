@@ -1,66 +1,207 @@
-<img src="assets/header-haze.gif" width="100%" alt="A slow, grainy loop of drifting grey-green haze with a faint waveform fading out to the right">
+<p align="center">
+  <img src="assets/banner/banner.gif" width="100%" alt="Syed Hadi Hassan — AI Engineer. Animated banner: the name in a geometric sans-serif over a grainy bluish-black haze, with a rotating focus word (machine learning, deep learning, generative AI, agentic systems, intelligent systems) and a faint signal trace.">
+</p>
 
-### Syed M. Hadi Hassan
+<p align="center">
+  <b>AI Engineer</b> &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Deep Learning &nbsp;·&nbsp; Generative AI &nbsp;·&nbsp; Intelligent Systems
+  <br>
+  <sub>BS Artificial Intelligence, Air University · Islamabad, Pakistan · Class of 2027</sub>
+</p>
 
-<sub>Islamabad, Pakistan · BS Artificial Intelligence, Air University · <a href="https://www.linkedin.com/in/syed-hadi-hassan-098866253/">LinkedIn</a></sub>
+<p align="center">
+  <a href="https://www.linkedin.com/in/syed-hadi-hassan-098866253/"><img src="https://img.shields.io/badge/LinkedIn-Syed%20Hadi%20Hassan-1F241E?style=for-the-badge&labelColor=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0U5RUNFMyIgZD0iTTMuMiA4LjhoMy42VjIxSDMuMnpNNSAzYTIuMSAyLjEgMCAxIDEgMCA0LjJBMi4xIDIuMSAwIDAgMSA1IDN6TTkuNCA4LjhoMy40djEuN2MuNi0xLjEgMi0yIDMuOS0yIDMuNCAwIDQuNyAyLjEgNC43IDUuN1YyMWgtMy42di02LjFjMC0xLjktLjUtMy4xLTIuMi0zLjEtMS44IDAtMi42IDEuMy0yLjYgMy4xVjIxSDkuNHoiLz48L3N2Zz4%3D" alt="LinkedIn: Syed Hadi Hassan"></a>
+  &nbsp;
+  <a href="https://github.com/Quantumcluse"><img src="https://img.shields.io/badge/GitHub-Quantumcluse-1F241E?style=for-the-badge&labelColor=24292F&logo=github&logoColor=white" alt="GitHub: Quantumcluse"></a>
+</p>
 
-Final-year AI undergraduate. Most recently a CAD developer at Zixel, working in C++ on
-geometry- and topology-related features of engineering software. In my own projects I work in
-Python on machine learning pipelines, information retrieval and multi-agent orchestration.
+<img src="assets/ui/divider.svg" width="100%" alt="">
 
-#### Experience
+## About
 
-**CAD Developer** · Zixel · <sub>Oct 2025 – Jun 2026</sub>  
-C++ development on CAD software: computational geometry and topology-related features,
-debugging, and working within a large existing engineering codebase.
+I'm Syed Hadi Hassan, a final-year BS Artificial Intelligence student at Air University, Islamabad. I work as an AI engineer in the practical sense: the model is one part of the job, and the rest is getting data into shape, evaluating results on data the model hasn't seen, and building the software around it so it can actually be used.
 
-**AI/ML Intern** · Siber Koza · <sub>Jul 2025 – Sep 2025</sub>
+My work so far spans classical machine learning and deep learning — feature engineering and model comparison on EEG signals, CNN and CNN-LSTM architectures — and the parts of AI built around language: retrieval, embeddings and agents. I've built a multi-agent system in which a coordinator plans each query and delegates to research, analysis and memory agents, and a retrieval engine that matches a free-text prompt to verses using sentence embeddings and FAISS. The direction I'm heading in is LLM application development: retrieval-augmented generation, agentic workflows with tool use and memory, and the evaluation that tells you whether either is working.
 
-**Co-founder** · CodeFlow Technologies · <sub>Jan 2025 – present</sub>
+I'm equally interested in the engineering that makes AI usable — backend services, APIs, deployment and MLOps. I've built a JWT-authenticated Node.js / MongoDB backend with role-based access control, and I spent nine months as a C++ developer on CAD software at Zixel, working on geometry- and topology-related features inside a large existing codebase.
 
-#### Selected work
+I learn by building: prototype, measure against a held-out baseline, then look closely at where it breaks. Alongside LLM and agent work, I've been prototyping computer vision pipelines — OpenCV preprocessing and YOLO model benchmarking.
 
-**[Driver drowsiness detection](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem)**  
-An EEG classification pipeline for alert and drowsy states. Feature engineering on 30-channel
-recordings (time-domain statistics and Welch band power, 270 features), followed by model
-evaluation across random forest, XGBoost, SVM, logistic regression, a 1D CNN and a CNN+LSTM.
-XGBoost reached 86.2% accuracy on a stratified 20% held-out split.  
-<sub>`python` `scikit-learn` `xgboost` `tensorflow` `scipy`</sub>
+<table>
+<tr>
+<td><sub>STUDYING</sub><br>BS Artificial Intelligence<br><sub>Air University · 2023 – 2027</sub></td>
+<td><sub>FOCUS</sub><br>LLM applications · agentic AI<br><sub>RAG · deep learning · computer vision</sub></td>
+<td><sub>BASED IN</sub><br>Islamabad, Pakistan<br><sub>UTC+5</sub></td>
+</tr>
+</table>
 
-**[Multi-agent chat system](https://github.com/Quantumcluse/multi-agent-chat-system-KRR)**  
-Multi-agent orchestration for question answering over a small knowledge base. A coordinator
-classifies each query, builds an execution plan and routes tasks to research, analysis and
-memory agents over a structured message protocol, logging every decision. Memory combines
-keyword search with vector similarity search in a FAISS index. Built for a knowledge
-representation and reasoning course.  
-<sub>`python` `faiss` `numpy` `docker`</sub>
+<img src="assets/ui/divider.svg" width="100%" alt="">
 
-**[Tadabbur](https://github.com/Quantumcluse/Tadabbur)**  
-Information retrieval over the Qur'an: verses are embedded with a MiniLM sentence-transformer
-and searched with FAISS to match a free-text emotional prompt. A second variant uses averaged
-GloVe vectors, filters candidates with VADER sentiment and asks Gemini for a short reflection.  
-<sub>`python` `sentence-transformers` `faiss` `nltk` `gemini`</sub>
+## Engineering highlights
 
-#### Stack
+<img src="assets/ui/highlights.png" width="100%" alt="Six highlight tiles: 86.2% XGBoost accuracy on EEG drowsiness (stratified 20% hold-out, 405 samples); 270 engineered EEG features; 6 models evaluated; 4 cooperating agents; 6,436 verse records indexed with MiniLM and FAISS; 12 months of industry experience.">
 
-<sub>languages</sub>&nbsp;
-![C++](https://img.shields.io/badge/C%2B%2B-2A2E28?style=flat-square&logo=cplusplus&logoColor=C9CEC2)
-![Python](https://img.shields.io/badge/Python-2A2E28?style=flat-square&logo=python&logoColor=C9CEC2)
-![JavaScript](https://img.shields.io/badge/JavaScript-2A2E28?style=flat-square&logo=javascript&logoColor=C9CEC2)  
-<sub>machine learning</sub>&nbsp;
-![scikit-learn](https://img.shields.io/badge/scikit--learn-2A2E28?style=flat-square&logo=scikitlearn&logoColor=C9CEC2)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2A2E28?style=flat-square&logo=tensorflow&logoColor=C9CEC2)
-![OpenCV](https://img.shields.io/badge/OpenCV-2A2E28?style=flat-square&logo=opencv&logoColor=C9CEC2)  
-<sub>backend</sub>&nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-2A2E28?style=flat-square&logo=nodedotjs&logoColor=C9CEC2)
-![Express](https://img.shields.io/badge/Express-2A2E28?style=flat-square&logo=express&logoColor=C9CEC2)
-![MongoDB](https://img.shields.io/badge/MongoDB-2A2E28?style=flat-square&logo=mongodb&logoColor=C9CEC2)  
-<sub>tools</sub>&nbsp;
-![Git](https://img.shields.io/badge/Git-2A2E28?style=flat-square&logo=git&logoColor=C9CEC2)
-![Docker](https://img.shields.io/badge/Docker-2A2E28?style=flat-square&logo=docker&logoColor=C9CEC2)
-![Jupyter](https://img.shields.io/badge/Jupyter-2A2E28?style=flat-square&logo=jupyter&logoColor=C9CEC2)
+- **86.2% accuracy** — XGBoost on 270 hand-engineered EEG features, stratified 20% hold-out (405 samples, macro F1 0.86). Five other models were compared on the same split; the deep-learning runs are reported as exploratory. <sub>[repo](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem)</sub>
+- **Four-agent architecture** — a coordinator plans and routes work to research, analysis and memory agents over a logged message protocol, run through five documented test scenarios. <sub>[repo](https://github.com/Quantumcluse/multi-agent-chat-system-KRR)</sub>
+- **6,436 records indexed** for semantic search with MiniLM sentence embeddings and FAISS. <sub>[repo](https://github.com/Quantumcluse/Tadabbur)</sub>
+- **YOLOv8 benchmark** — nano vs medium: 170 ms vs 727 ms per image in a lab run, alongside OpenCV preprocessing and defect-detection pipelines. <sub>[repo](https://github.com/Quantumcluse/aipdd-cv-prototyping)</sub>
+- **12 months in industry** — a three-month AI/ML internship and nine months of C++ development on CAD software.
 
-#### Activity
+<img src="assets/ui/divider.svg" width="100%" alt="">
+
+## Experience
+
+<table>
+<tr>
+<td width="30%" valign="top">
+<b>CAD Developer</b><br>
+Zixel<br>
+<sub>Oct 2025 – Jun 2026</sub>
+</td>
+<td valign="top">
+C++ development on CAD software: computational geometry and topology-related features, debugging, and working within a large existing engineering codebase.<br>
+<img src="https://img.shields.io/badge/C%2B%2B-1F241E?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++"> <img src="https://img.shields.io/badge/CAD-1F241E?style=flat-square" alt="CAD"> <img src="https://img.shields.io/badge/Computational%20geometry-1F241E?style=flat-square" alt="Computational geometry"> <img src="https://img.shields.io/badge/Topology-1F241E?style=flat-square" alt="Topology">
+</td>
+</tr>
+<tr>
+<td width="30%" valign="top">
+<b>AI/ML Intern</b><br>
+Siber Koza International<br>
+<sub>Jul 2025 – Sep 2025</sub>
+</td>
+<td valign="top">
+Three-month internship in AI/ML development.
+</td>
+</tr>
+</table>
+
+<img src="assets/ui/divider.svg" width="100%" alt="">
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem"><img src="assets/projects/drowsiness.png" width="100%" alt="Pipeline: 30-channel EEG, time-domain and band-power features (270), six models, XGBoost 86.2% on held-out data"></a>
+
+### [Driver Drowsiness Detection](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem)
+
+Classifies alert vs. drowsy states from brain activity rather than camera footage.
+
+**Approach** — 30-channel EEG windows → five time-domain statistics and four Welch band powers per channel (270 features) → random forest, XGBoost, SVM and logistic regression, plus a 1D CNN and CNN+LSTM on the raw windows.<br>
+**Result** — XGBoost: 86.2% accuracy, macro F1 0.86 on a stratified 20% hold-out (405 samples).
+
+<img src="https://img.shields.io/badge/Python-1F241E?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/scikit--learn-1F241E?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"> <img src="https://img.shields.io/badge/XGBoost-1F241E?style=flat-square" alt="XGBoost"> <img src="https://img.shields.io/badge/TensorFlow-1F241E?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"> <img src="https://img.shields.io/badge/SciPy-1F241E?style=flat-square&logo=scipy&logoColor=8CAAE6" alt="SciPy"> <img src="https://img.shields.io/badge/EEG%20signals-1F241E?style=flat-square" alt="EEG signals">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Quantumcluse/multi-agent-chat-system-KRR"><img src="assets/projects/multi-agent.png" width="100%" alt="Architecture: user question to coordinator (classify, plan) to research, analysis and memory agents, to synthesis and a decision log"></a>
+
+### [Multi-Agent Chat System](https://github.com/Quantumcluse/multi-agent-chat-system-KRR)
+
+Answers multi-part questions by splitting the work between specialised agents, with every decision traceable.
+
+**Approach** — a coordinator scores query complexity, builds a step plan and routes typed messages to research, analysis and memory agents. Memory is hybrid: keyword search plus FAISS similarity search over hashed bag-of-words vectors.<br>
+**Result** — five logged scenario runs (simple, complex, memory, multi-step, collaborative); Dockerfile and Compose setup. Built for a knowledge representation & reasoning course.
+
+<img src="https://img.shields.io/badge/Python-1F241E?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/FAISS-1F241E?style=flat-square&logo=meta&logoColor=0467DF" alt="FAISS"> <img src="https://img.shields.io/badge/Multi--agent-1F241E?style=flat-square" alt="Multi-agent"> <img src="https://img.shields.io/badge/Docker-1F241E?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Quantumcluse/Tadabbur"><img src="assets/projects/tadabbur.png" width="100%" alt="Pipeline: free-text feeling, MiniLM or GloVe embedding, FAISS top-k search with VADER filter, verse with reference and a Gemini reflection"></a>
+
+### [Tadabbur](https://github.com/Quantumcluse/Tadabbur)
+
+Finds Qur'anic verses that speak to how someone feels, described in their own words.
+
+**Approach** — 6,436 English verse records embedded with `all-MiniLM-L6-v2` and searched with FAISS. A second variant averages GloVe vectors, filters candidates with VADER sentiment and prompts Gemini for a short reflection.<br>
+**Result** — three notebook prototypes covering semantic search, emotion-prompted retrieval and an LLM-assisted helper.
+
+<img src="https://img.shields.io/badge/Python-1F241E?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/Sentence%20Transformers-1F241E?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Sentence Transformers"> <img src="https://img.shields.io/badge/FAISS-1F241E?style=flat-square&logo=meta&logoColor=0467DF" alt="FAISS"> <img src="https://img.shields.io/badge/Gemini-1F241E?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini"> <img src="https://img.shields.io/badge/NLTK%20VADER-1F241E?style=flat-square" alt="NLTK VADER">
+</td>
+<td width="50%" valign="top">
+
+### Also on GitHub
+
+**[AI-Genius](https://github.com/Quantumcluse/AI-Genius)** — Express / MongoDB backend with JWT access and refresh tokens and three-role access control (admin, premium, free).
+
+**[cv-prototyping](https://github.com/Quantumcluse/aipdd-cv-prototyping)** — OpenCV preprocessing, HSV defect detection, edge filtering and YOLOv8 model benchmarking, with a written system architecture.
+
+<sub>→ [all repositories](https://github.com/Quantumcluse?tab=repositories)</sub>
+</td>
+</tr>
+</table>
+
+<img src="assets/ui/divider.svg" width="100%" alt="">
+
+## Technical skillset
+
+<sub><img src="https://img.shields.io/badge/%20-1E4D2B?style=flat-square" alt="green"> used in my public projects &nbsp; <img src="https://img.shields.io/badge/%20-1F241E?style=flat-square" alt="charcoal"> wider AI engineering stack. No proficiency levels implied.</sub>
+
+#### AI engineering
+
+<table>
+<tr>
+<td width="22%" valign="top"><b>Generative AI & LLMs</b></td>
+<td><img src="https://img.shields.io/badge/OpenAI%20API-1F241E?style=flat-square" alt="OpenAI API"> <img src="https://img.shields.io/badge/Claude-1F241E?style=flat-square&logo=claude&logoColor=D97757" alt="Claude"> <img src="https://img.shields.io/badge/Gemini-1E4D2B?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini"> <img src="https://img.shields.io/badge/Hugging%20Face%20Transformers-1F241E?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face Transformers"> <img src="https://img.shields.io/badge/Ollama-1F241E?style=flat-square&logo=ollama&logoColor=E9ECE3" alt="Ollama"> <img src="https://img.shields.io/badge/vLLM-1F241E?style=flat-square&logo=vllm&logoColor=30A2FF" alt="vLLM"> <img src="https://img.shields.io/badge/llama.cpp-1F241E?style=flat-square" alt="llama.cpp"><br><sub>LLMs · prompt engineering · structured outputs · function & tool calling · fine-tuning · PEFT · LoRA / QLoRA · quantization · multimodal models · open-weight models</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Agentic AI & orchestration</b></td>
+<td><img src="https://img.shields.io/badge/LangChain-1F241E?style=flat-square&logo=langchain&logoColor=7FC8FF" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-1F241E?style=flat-square&logo=langgraph&logoColor=7FC8FF" alt="LangGraph"> <img src="https://img.shields.io/badge/LlamaIndex-1F241E?style=flat-square" alt="LlamaIndex"> <img src="https://img.shields.io/badge/CrewAI-1F241E?style=flat-square&logo=crewai&logoColor=FF5A50" alt="CrewAI"> <img src="https://img.shields.io/badge/AutoGen-1F241E?style=flat-square" alt="AutoGen"> <img src="https://img.shields.io/badge/Semantic%20Kernel-1F241E?style=flat-square" alt="Semantic Kernel"> <img src="https://img.shields.io/badge/Model%20Context%20Protocol-1F241E?style=flat-square&logo=modelcontextprotocol&logoColor=E9ECE3" alt="Model Context Protocol"> <img src="https://img.shields.io/badge/DSPy-1F241E?style=flat-square" alt="DSPy"><br><sub>multi-agent systems · agentic workflows · tool-using agents · agent memory · planning & reasoning · workflow orchestration · human-in-the-loop</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>RAG & vector search</b></td>
+<td><img src="https://img.shields.io/badge/FAISS-1E4D2B?style=flat-square&logo=meta&logoColor=0467DF" alt="FAISS"> <img src="https://img.shields.io/badge/Sentence%20Transformers-1E4D2B?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Sentence Transformers"> <img src="https://img.shields.io/badge/Chroma-1F241E?style=flat-square" alt="Chroma"> <img src="https://img.shields.io/badge/Qdrant-1F241E?style=flat-square&logo=qdrant&logoColor=DC244C" alt="Qdrant"> <img src="https://img.shields.io/badge/Pinecone-1F241E?style=flat-square" alt="Pinecone"> <img src="https://img.shields.io/badge/Weaviate-1F241E?style=flat-square" alt="Weaviate"> <img src="https://img.shields.io/badge/Milvus-1F241E?style=flat-square&logo=milvus&logoColor=00A1EA" alt="Milvus"><br><sub>retrieval-augmented generation · embeddings · semantic search · hybrid search · reranking · chunking strategies · knowledge bases</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Machine learning & deep learning</b></td>
+<td><img src="https://img.shields.io/badge/PyTorch-1F241E?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch"> <img src="https://img.shields.io/badge/TensorFlow-1E4D2B?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"> <img src="https://img.shields.io/badge/Keras-1E4D2B?style=flat-square&logo=keras&logoColor=D00000" alt="Keras"> <img src="https://img.shields.io/badge/scikit--learn-1E4D2B?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="scikit-learn"> <img src="https://img.shields.io/badge/XGBoost-1E4D2B?style=flat-square" alt="XGBoost"> <img src="https://img.shields.io/badge/LightGBM-1F241E?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/CatBoost-1F241E?style=flat-square" alt="CatBoost"> <img src="https://img.shields.io/badge/JAX-1F241E?style=flat-square" alt="JAX"> <img src="https://img.shields.io/badge/NumPy-1E4D2B?style=flat-square&logo=numpy&logoColor=4DABCF" alt="NumPy"> <img src="https://img.shields.io/badge/pandas-1E4D2B?style=flat-square&logo=pandas&logoColor=E70488" alt="pandas"> <img src="https://img.shields.io/badge/SciPy-1E4D2B?style=flat-square&logo=scipy&logoColor=8CAAE6" alt="SciPy"> <img src="https://img.shields.io/badge/Polars-1F241E?style=flat-square&logo=polars&logoColor=0075FF" alt="Polars"><br><sub>feature engineering · model evaluation · gradient boosting · CNNs · LSTMs · transformers · signal processing</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Natural language processing</b></td>
+<td><img src="https://img.shields.io/badge/NLTK-1E4D2B?style=flat-square" alt="NLTK"> <img src="https://img.shields.io/badge/spaCy-1F241E?style=flat-square&logo=spacy&logoColor=09A3D5" alt="spaCy"> <img src="https://img.shields.io/badge/Hugging%20Face-1F241E?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face"><br><sub>text classification · sentiment analysis · named entity recognition · text embeddings · semantic similarity · information retrieval · text preprocessing</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Computer vision</b></td>
+<td><img src="https://img.shields.io/badge/OpenCV-1E4D2B?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV"> <img src="https://img.shields.io/badge/Ultralytics%20YOLO-1E4D2B?style=flat-square&logo=ultralytics&logoColor=E9ECE3" alt="Ultralytics YOLO"> <img src="https://img.shields.io/badge/TorchVision-1F241E?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="TorchVision"><br><sub>object detection · image classification · segmentation · image processing · OCR · multimodal vision</sub></td>
+</tr>
+</table>
+
+#### Engineering & infrastructure
+
+<table>
+<tr>
+<td width="22%" valign="top"><b>Languages</b></td>
+<td><img src="https://img.shields.io/badge/Python-1E4D2B?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-1E4D2B?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++"> <img src="https://img.shields.io/badge/JavaScript-1E4D2B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-1F241E?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"> <img src="https://img.shields.io/badge/SQL-1F241E?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/Bash-1F241E?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash"></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>MLOps & LLMOps</b></td>
+<td><img src="https://img.shields.io/badge/MLflow-1F241E?style=flat-square&logo=mlflow&logoColor=0194E2" alt="MLflow"> <img src="https://img.shields.io/badge/Weights%20%26%20Biases-1F241E?style=flat-square&logo=weightsandbiases&logoColor=FFBE00" alt="Weights & Biases"> <img src="https://img.shields.io/badge/DVC-1F241E?style=flat-square&logo=dvc&logoColor=13ADC7" alt="DVC"> <img src="https://img.shields.io/badge/ONNX-1F241E?style=flat-square&logo=onnx&logoColor=005CED" alt="ONNX"> <img src="https://img.shields.io/badge/TensorRT-1F241E?style=flat-square&logo=nvidia&logoColor=76B900" alt="TensorRT"> <img src="https://img.shields.io/badge/BentoML-1F241E?style=flat-square&logo=bentoml&logoColor=E9ECE3" alt="BentoML"> <img src="https://img.shields.io/badge/Docker-1E4D2B?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-1F241E?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="Kubernetes"> <img src="https://img.shields.io/badge/GitHub%20Actions-1E4D2B?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"><br><sub>experiment tracking · model serving · model monitoring · evaluation · CI/CD</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Backend & APIs</b></td>
+<td><img src="https://img.shields.io/badge/FastAPI-1F241E?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-1F241E?style=flat-square&logo=flask&logoColor=3BABC3" alt="Flask"> <img src="https://img.shields.io/badge/Django-1F241E?style=flat-square&logo=django&logoColor=44B78B" alt="Django"> <img src="https://img.shields.io/badge/Node.js-1E4D2B?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"> <img src="https://img.shields.io/badge/Express-1E4D2B?style=flat-square&logo=express&logoColor=E9ECE3" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-1E4D2B?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"> <img src="https://img.shields.io/badge/PostgreSQL-1F241E?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-1F241E?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL"> <img src="https://img.shields.io/badge/Redis-1F241E?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"> <img src="https://img.shields.io/badge/JWT-1E4D2B?style=flat-square&logo=jsonwebtokens&logoColor=E9ECE3" alt="JWT"><br><sub>REST APIs · authentication & RBAC · API integration · backend architecture</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Data</b></td>
+<td><img src="https://img.shields.io/badge/Apache%20Spark-1F241E?style=flat-square&logo=apachespark&logoColor=E25A1C" alt="Apache Spark"> <img src="https://img.shields.io/badge/Apache%20Kafka-1F241E?style=flat-square&logo=apachekafka&logoColor=E9ECE3" alt="Apache Kafka"> <img src="https://img.shields.io/badge/Apache%20Airflow-1F241E?style=flat-square&logo=apacheairflow&logoColor=017CEE" alt="Apache Airflow"> <img src="https://img.shields.io/badge/Matplotlib-1E4D2B?style=flat-square" alt="Matplotlib"> <img src="https://img.shields.io/badge/Plotly-1F241E?style=flat-square&logo=plotly&logoColor=7A76FF" alt="Plotly"><br><sub>exploratory data analysis · preprocessing · statistical modelling · data pipelines · visualization</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Cloud & infrastructure</b></td>
+<td><img src="https://img.shields.io/badge/AWS-1F241E?style=flat-square" alt="AWS"> <img src="https://img.shields.io/badge/Google%20Cloud-1F241E?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud"> <img src="https://img.shields.io/badge/Azure-1F241E?style=flat-square" alt="Azure"> <img src="https://img.shields.io/badge/Linux-1F241E?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"> <img src="https://img.shields.io/badge/NVIDIA%20GPUs-1F241E?style=flat-square&logo=nvidia&logoColor=76B900" alt="NVIDIA GPUs"><br><sub>cloud AI services · GPU computing · containers</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Tools</b></td>
+<td><img src="https://img.shields.io/badge/Jupyter-1E4D2B?style=flat-square&logo=jupyter&logoColor=F37626" alt="Jupyter"> <img src="https://img.shields.io/badge/Google%20Colab-1E4D2B?style=flat-square&logo=googlecolab&logoColor=F9AB00" alt="Google Colab"> <img src="https://img.shields.io/badge/Git-1E4D2B?style=flat-square&logo=git&logoColor=F03C2E" alt="Git"> <img src="https://img.shields.io/badge/GitHub-1E4D2B?style=flat-square&logo=github&logoColor=E9ECE3" alt="GitHub"> <img src="https://img.shields.io/badge/VS%20Code-1F241E?style=flat-square" alt="VS Code"> <img src="https://img.shields.io/badge/Antigravity-1F241E?style=flat-square" alt="Antigravity"> <img src="https://img.shields.io/badge/Postman-1F241E?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman"> <img src="https://img.shields.io/badge/Conda-1F241E?style=flat-square&logo=anaconda&logoColor=44A833" alt="Conda"><br><sub>virtual environments</sub></td>
+</tr>
+<tr>
+<td width="22%" valign="top"><b>Software engineering</b></td>
+<td><sub>C++ · CAD software · computational geometry · topology · debugging large existing codebases</sub></td>
+</tr>
+</table>
+
+<img src="assets/ui/divider.svg" width="100%" alt="">
+
+## Activity
 
 <!-- Rendered weekly by .github/workflows/snake.yml onto the `output` branch.
      Fallback if the workflow is disabled: point both sources at
@@ -70,3 +211,5 @@ GloVe vectors, filters candidates with VADER sentiment and asks Gemini for a sho
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
   <img alt="Contribution calendar for the last year, with a snake moving across it and eating each day that has contributions" src="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
 </picture>
+
+<p align="center"><sub>Syed Hadi Hassan · Islamabad · <a href="https://www.linkedin.com/in/syed-hadi-hassan-098866253/">LinkedIn</a></sub></p>
