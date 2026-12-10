@@ -2,7 +2,7 @@
 
 Static layer (drawn once): blurred charcoal/moss haze, film grain, vignette,
 the name in Space Grotesk and small IBM Plex Mono captions.
-Animated layer: a rotating focus word under the name (cross-fade) and a
+Animated layer: a focus word under the name that types out, holds with a\nblinking cursor and backspaces, and a
 slow signal trace across the bottom band. Only those two regions change
 between frames, which keeps the GIF small and the name perfectly still.
 
@@ -36,9 +36,23 @@ MUTED = (134, 148, 170)
 MOSS_LIGHT = (156, 186, 226)   # word accent, pale blue
 
 WORDS = ["machine learning", "deep learning", "generative ai", "agentic systems", "intelligent systems"]
-HOLD, FADE = 12, 4              # frames per word: hold, then out/in transition
-N = len(WORDS) * (HOLD + FADE)  # 80 frames
-FRAME_MS = 110
+FRAME_MS = 70
+TYPE, HOLD, ERASE, GAP = 1, 26, 2, 4  # chars typed per frame, hold frames, chars erased per frame, empty frames
+BLINK = 7                             # cursor on/off period while idle, in frames
+
+
+def word_script(word):
+    """(visible text, cursor on) for each frame of one word's type-hold-erase cycle."""
+    out = [(word[:n], True) for n in range(1, len(word) + 1, TYPE)]
+    out += [(word, (j // BLINK) % 2 == 0) for j in range(HOLD)]
+    out += [(word[:n], True) for n in range(len(word) - ERASE, 0, -ERASE)]
+    out += [("", (j // BLINK) % 2 == 0) for j in range(GAP)]
+    return out
+
+
+SCRIPT = [step for w in WORDS for step in word_script(w)]
+N = len(SCRIPT)
+TRACE_CYCLES = max(1, round(N * FRAME_MS / 8800))  # keep the trace at its original ~8.8 s period
 
 
 # ---------------------------------------------------------------- static layer
@@ -83,9 +97,13 @@ BAND_Y0, BAND_Y1 = 244, 290
 BAND_X0, BAND_X1 = X0, W - 160
 
 
-def word_layer(text, alpha, dy=0):
+def word_layer(text, cursor):
     layer = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(layer).text((WORD_X, 202 + dy), text, font=MONO_MED, fill=int(255 * alpha))
+    dl = ImageDraw.Draw(layer)
+    dl.text((WORD_X, 202), text, font=MONO_MED, fill=255)
+    if cursor:  # block cursor just after the last character
+        cx = WORD_X + dl.textlength(text, font=MONO_MED) + 3
+        dl.rectangle([cx, 204, cx + 10, 226], fill=255)
     return np.asarray(layer).astype(np.float32) / 255
 
 
@@ -108,28 +126,15 @@ def trace_layer(t):
 frames = []
 for f in range(N):
     t = f / N                                                 # 0..1, seamless
-    i, k = divmod(f, HOLD + FADE)
     arr = base_arr.copy()
-    if k < HOLD:
-        layers = [(WORDS[i], 1.0, 0)]
-    else:  # sequential: old word lifts and fades out, then the new one rises in
-        j = k - HOLD                      # 0..FADE-1
-        half = FADE / 2
-        if j < half:
-            p = (j + 1) / (half + 0.5)
-            layers = [(WORDS[i], 1 - p, -int(4 * p))]
-        else:
-            p = (j - half + 1) / (half + 0.5)
-            layers = [(WORDS[(i + 1) % len(WORDS)], p, int(4 * (1 - p)))]
-    for text, a, dy in layers:
-        m = word_layer(text, a, dy)[..., None]
-        arr = arr * (1 - m) + np.array(MOSS_LIGHT) * m
-    m = (trace_layer(t) * 0.75)[..., None]
+    m = word_layer(*SCRIPT[f])[..., None]
+    arr = arr * (1 - m) + np.array(MOSS_LIGHT) * m
+    m = (trace_layer((t * TRACE_CYCLES) % 1) * 0.75)[..., None]
     arr = arr * (1 - m) + np.array(OFF_WHITE) * m
     frames.append(Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)))
 
 # shared palette from a composite of frames, so every word and the trace have colours
-probe = Image.fromarray(np.concatenate([np.asarray(frames[j]) for j in (0, 5, 12)], axis=0))
+probe = Image.fromarray(np.concatenate([np.asarray(frames[j]) for j in (0, N // 3, 2 * N // 3)], axis=0))
 pal = probe.quantize(colors=128, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
 q = [fr.quantize(palette=pal, dither=Image.Dither.NONE) for fr in frames]
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
