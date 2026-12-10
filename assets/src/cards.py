@@ -114,6 +114,17 @@ PLATES = {
         ("engines", ["threads · Numba", "processes · MPI", "GPU (CuPy)"]),
         ("result", ["Numba 12.0×", "bit-identical"]),
     ]),
+    "dost": ("06 — VOICE DESK COMPANION  ·  IN PROGRESS", [
+        ("listen", ["ESP32 mic", "Whisper STT"]),
+        ("understand", ["MiniLM intents", "confidence gate"]),
+        ("fuse", ["intent + sensors", "DHT22 · LDR"]),
+        ("react", ["OLED face", "servo · LED"]),
+    ]),
+    "whistleblower": ("07 — SPEECH TRANSCRIPTION  ·  IN PROGRESS", [
+        ("audio", ["meetings", "lectures", "interviews"]),
+        ("model", ["Whisper"]),
+        ("output", ["text transcript"]),
+    ]),
 }
 PW, PH = 1000, 350
 for key, (title, stages) in PLATES.items():
@@ -123,7 +134,8 @@ for key, (title, stages) in PLATES.items():
     d.text((M + 40, M + 30), title, font=MONO_M(22), fill=MOSS)
     d.line([(M + 40, M + 70), (M + PW - 40, M + 70)], fill=(40, 54, 78, 255), width=2)
     n = len(stages)
-    colw, gapx, x0, top = 196, 46, M + 40, M + 104
+    colw, x0, top = 196, M + 40, M + 104
+    gapx = 46 if n == 4 else (PW - 80 - n * colw) / (n - 1)  # spread fewer columns across the plate
     box_h, box_gap = 52, 12
     for i, (head, items) in enumerate(stages):
         cx = x0 + i * (colw + gapx)

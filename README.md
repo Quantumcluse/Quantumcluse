@@ -157,6 +157,31 @@ Runs one spatial SEIRD epidemic model on six execution engines to compare parall
 <sub>→ [all repositories](https://github.com/Quantumcluse?tab=repositories)</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Quantumcluse/Dost"><img src="assets/projects/dost.png" width="100%" alt="Planned pipeline: ESP32 microphone and Whisper speech-to-text, MiniLM intent matching with a confidence gate, fusion of intent with DHT22 and LDR sensor readings, reaction through an OLED face, servo and LED"></a>
+
+### [Dost](https://github.com/Quantumcluse/Dost) <img src="https://img.shields.io/badge/in%20progress-1F5FAF?style=flat-square" alt="in progress">
+
+A voice-controlled AI desk buddy on an ESP32 that answers quick questions and reacts with an animated face, taking the state of the room into account.
+
+**Approach** — Whisper transcribes spoken commands, MiniLM sentence embeddings match them to intents (weather, arithmetic, emotion, room status, greeting), and a fusion engine combines the intent with live temperature, humidity and light readings to pick the reply and the face shown. FastAPI inference service, Streamlit dashboard, SQLite logging, PyInstaller build.<br>
+**Status** — proposal and implementation plan published; a three-person team project. My part: the serial bridge, SQLite storage, Streamlit dashboard and packaging.
+
+<img src="https://img.shields.io/badge/ESP32-161B26?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32"> <img src="https://img.shields.io/badge/Whisper-161B26?style=flat-square&logo=openai&logoColor=E7ECF4" alt="Whisper"> <img src="https://img.shields.io/badge/Sentence%20Transformers-161B26?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Sentence Transformers"> <img src="https://img.shields.io/badge/FastAPI-161B26?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI"> <img src="https://img.shields.io/badge/Streamlit-161B26?style=flat-square&logo=streamlit&logoColor=FF4B4B" alt="Streamlit"> <img src="https://img.shields.io/badge/SQLite-161B26?style=flat-square&logo=sqlite&logoColor=4FA3D9" alt="SQLite">
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Quantumcluse/whistleblower"><img src="assets/projects/whistleblower.png" width="100%" alt="Planned pipeline: audio from meetings, lectures and interviews, transcribed by a Whisper model into a text transcript"></a>
+
+### [WhistleBlower](https://github.com/Quantumcluse/whistleblower) <img src="https://img.shields.io/badge/in%20progress-1F5FAF?style=flat-square" alt="in progress">
+
+Speech-to-text transcription built on OpenAI's Whisper models, for meetings, lectures, interviews, podcasts and content creation.
+
+**Status** — early stage; the code isn't published yet.
+
+<img src="https://img.shields.io/badge/Python-161B26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/Whisper-161B26?style=flat-square&logo=openai&logoColor=E7ECF4" alt="Whisper"> <img src="https://img.shields.io/badge/Speech%20recognition-161B26?style=flat-square" alt="Speech recognition">
+</td>
+</tr>
 </table>
 
 <p align="center">
