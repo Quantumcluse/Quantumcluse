@@ -2,7 +2,7 @@
 # Rebuild every generated image in assets/ from its source script.
 #
 # Fetches the fonts the scripts need (SIL Open Font License, from
-# github.com/google/fonts) into a cache folder, then runs the three
+# github.com/google/fonts) into a cache folder, then runs the four
 # generators. Needs Python 3 with Pillow and NumPy, and curl.
 #
 # usage, from the repository root:
@@ -29,3 +29,4 @@ fetch SpaceGrotesk-VF.ttf         "spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf"
 python assets/src/cards.py "$FONT_DIR" assets
 python assets/src/animations.py assets
 python assets/src/banner_gif.py "$FONT_DIR" assets/banner/banner.gif
+python assets/src/donut_gif.py "$FONT_DIR" assets/ui/donut.gif
