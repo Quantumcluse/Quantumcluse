@@ -82,6 +82,27 @@ for n, (big, label, ctx) in enumerate(TILES):
     d.multiline_text((x + 36, y + 160), ctx, font=SANS(21), fill=MUTED, spacing=6)
 save(im, f"{OUT}/ui/highlights.png")
 
+# ------------------------------------------------------- about tiles
+# Same card as the highlight tiles; the value is a phrase, so it is set smaller.
+ABOUT = [
+    ("BS Artificial Intelligence", "STUDYING", "Air University · 2023 – 2027"),
+    ("LLM apps · agentic AI", "FOCUS", "RAG · deep learning · computer vision"),
+    ("Islamabad, Pakistan", "BASED IN", "UTC+5"),
+]
+AH = 190
+im = Image.new("RGBA", (COLS * TW + (COLS - 1) * GAP + 2 * M, AH + 2 * M), (0, 0, 0, 0))
+for n, (value, label, ctx) in enumerate(ABOUT):
+    x, y = M + n * (TW + GAP), M
+    hazy_box(im, [x, y, x + TW - 1, y + AH - 1], 18, CARD, LINE, spread=16, strength=235)
+    d = ImageDraw.Draw(im)
+    size = 50
+    while d.textlength(value, font=SERIF(size)) > TW - 72 and size > 30:
+        size -= 1  # long phrases shrink until they fit the card
+    d.text((x + 34, y + 26), value, font=SERIF(size), fill=OFF)
+    d.text((x + 36, y + 96), label, font=MONO_M(19), fill=MOSS)
+    d.text((x + 36, y + 128), ctx, font=SANS(21), fill=MUTED)
+save(im, f"{OUT}/ui/about.png")
+
 # ------------------------------------------------------------ project plates
 PLATES = {
     "drowsiness": ("01 — EEG CLASSIFICATION", [
