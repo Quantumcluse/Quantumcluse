@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner/banner.gif" width="100%" alt="Syed Hadi Hassan — AI Engineer. Animated banner: the name in a geometric sans-serif over a grainy bluish-black haze, with a rotating focus word (machine learning, deep learning, generative AI, agentic systems, intelligent systems) and a faint signal trace.">
+  <img src="assets/banner/banner.gif" width="100%" alt="Syed Hadi Hassan — AI Engineer. Animated banner: the name in a geometric sans-serif over a grainy bluish-black haze, with a focus word that types itself out and backspaces in turn (machine learning, deep learning, generative AI, agentic systems, intelligent systems) and a faint signal trace.">
 </p>
 
 <p align="center">
