@@ -1,6 +1,5 @@
 """Animated SVGs for the profile README: a section divider with a travelling
-light pulse, a terminal that types out runs of two projects, and a Game of
-Life strip on a CRT-style dot grid for the footer.
+light pulse and a terminal that types out runs of two projects.
 
 Everything is CSS keyframes inside the SVG (GitHub renders SVGs as images,
 so no scripts), with a prefers-reduced-motion fallback that shows the final
@@ -153,79 +152,3 @@ text{{font-family:{MONO};font-size:14px;white-space:pre}}
 </svg>
 """
 write(f"{OUT}/ui/terminal.svg", terminal)
-
-# ------------------------------------------------------- game of life strip
-# Conway's Game of Life on a small toroidal strip, drawn like a blue-phosphor
-# CRT: spaceships cruise the two lanes, wrapping around. A c/2 spaceship
-# repeats its shape every 4 generations, two cells further on, so each ship is
-# stored as its 4 phases and moved with a stepped CSS translate.
-def life_step(cells):
-    from collections import Counter
-    n = Counter((x + dx, y + dy) for x, y in cells for dx in (-1, 0, 1) for dy in (-1, 0, 1) if dx or dy)
-    return {c for c, k in n.items() if k == 3 or (k == 2 and c in cells)}
-
-
-LWSS = {(1, 0), (4, 0), (0, 1), (0, 2), (4, 2), (0, 3), (1, 3), (2, 3), (3, 3)}
-MWSS = {(3, 0), (1, 1), (5, 1), (0, 2), (0, 3), (5, 3), (0, 4), (1, 4), (2, 4), (3, 4), (4, 4)}
-
-
-def phases(ship, rightward):
-    """The ship's cells in each of its 4 phases, relative to generation 0."""
-    if rightward:
-        ship = {(-x, y) for x, y in ship}
-    out, c = [], ship
-    for _ in range(4):
-        out.append(c)
-        c = life_step(c)
-    assert {(x + (-2 if rightward else 2), y) for x, y in c} == ship  # period 4, 2 cells
-    return out
-
-
-COLS, ROWS, CELL = 228, 16, 3.5          # 798 x 56 px
-GEN = 0.085                               # seconds per generation
-LAP = 2 * COLS * GEN                      # c/2: a full lap takes 2 * COLS generations
-LW, LH = COLS * CELL, ROWS * CELL
-SHIPS = [  # (pattern, rightward, start column, top row)
-    (LWSS, True, 30, 2), (MWSS, True, 140, 1),
-    (MWSS, False, 80, 9), (LWSS, False, 190, 10),
-]
-css = [
-    f"@keyframes ph{{0%{{opacity:1}}25%,100%{{opacity:0}}}}"
-    f".ph{{opacity:0;animation:ph {4 * GEN:.3f}s steps(1,end) infinite}}"
-    f"@keyframes r{{from{{transform:translateX(0)}}to{{transform:translateX({LW}px)}}}}"
-    f"@keyframes l{{from{{transform:translateX(0)}}to{{transform:translateX(-{LW}px)}}}}"
-    f".r{{animation:r {LAP:.2f}s steps({COLS // 2},end) infinite}}"
-    f".l{{animation:l {LAP:.2f}s steps({COLS // 2},end) infinite}}"
-    "@media (prefers-reduced-motion:reduce){.r,.l{animation:none}.ph{animation:none}.p0{opacity:1}}"
-]
-for k in range(4):  # phase k shows during generation k of every 4
-    css.append(f".p{k}{{animation-delay:-{((4 - k) % 4) * GEN:.3f}s}}")
-ships = []
-for pattern, right, col, row in SHIPS:
-    groups = []
-    for k, cells in enumerate(phases(pattern, right)):
-        rects = "".join(f'<rect x="{(x + col) * CELL:.1f}" y="{(y + row) * CELL:.1f}" width="{CELL - .6:.1f}" height="{CELL - .6:.1f}"/>'
-                        for x, y in sorted(cells))
-        groups.append(f'<g class="ph p{k}">{rects}</g>')
-    body_ = "".join(groups)
-    # a second copy one lap behind makes the wrap-around seamless
-    shift = -LW if right else LW
-    ships.append(f'<g class="{"r" if right else "l"}">{body_}<g transform="translate({shift} 0)">{body_}</g></g>')
-life = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{LW:.0f}" height="{LH:.0f}" viewBox="0 0 {LW:.0f} {LH:.0f}" role="img" aria-label="Conway's Game of Life on a small CRT-style strip: spaceships cruise across two lanes and wrap around">
-<style>{''.join(css)}</style>
-<defs>
-<pattern id="dots" width="{CELL}" height="{CELL}" patternUnits="userSpaceOnUse"><rect x="{CELL / 2 - .5}" y="{CELL / 2 - .5}" width="1" height="1" fill="#7F8FA8" fill-opacity=".28"/></pattern>
-<pattern id="scan" width="4" height="3" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity=".35"/></pattern>
-<linearGradient id="fade"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".1" stop-color="#fff"/><stop offset=".9" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<mask id="m"><rect width="{LW}" height="{LH}" fill="url(#fade)"/></mask>
-<filter id="glow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<clipPath id="c"><rect width="{LW}" height="{LH}"/></clipPath>
-</defs>
-<g mask="url(#m)" clip-path="url(#c)">
-<rect width="{LW}" height="{LH}" fill="url(#dots)"/>
-<g fill="{ACCENT}" filter="url(#glow)">{''.join(ships)}</g>
-<rect width="{LW}" height="{LH}" fill="url(#scan)"/>
-</g>
-</svg>
-"""
-write(f"{OUT}/ui/life.svg", life)
