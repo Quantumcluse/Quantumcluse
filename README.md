@@ -159,6 +159,11 @@ Runs one spatial SEIRD epidemic model on six execution engines to compare parall
 </tr>
 </table>
 
+<p align="center">
+  <img src="assets/ui/terminal.svg" width="100%" alt="Terminal replay of two recorded runs. mirage demo: decoys start on localhost in dry-run, twelve synthetic password guesses are labelled BRUTE_FORCE and skipped because the source is loopback, strict verification passes with 20 records and 4 signed checkpoints, and no plaintext password appears in the log. EpiGrid benchmark on a 2000 by 2000 grid: sequential 87.35 ms per day, Numba 7.26 ms (12.04x), message passing 28.22 ms (3.10x), and every checksum matches the sequential grid.">
+  <br><sub>Replay of recorded runs from <a href="https://github.com/Quantumcluse/mirage-adaptive-deception-honeypot">Mirage</a> and <a href="https://github.com/Quantumcluse/epigrid-parallel-epidemic-simulator">EpiGrid</a>; figures from each repository's README.</sub>
+</p>
+
 <img src="assets/ui/divider.svg" width="100%" alt="">
 
 ## Technical skillset
@@ -231,7 +236,7 @@ Runs one spatial SEIRD epidemic model on six execution engines to compare parall
 
 ## Activity
 
-<!-- Rendered weekly by .github/workflows/snake.yml onto the `output` branch.
+<!-- Rendered daily by .github/workflows/snake.yml onto the `output` branch.
      Fallback if the workflow is disabled: point both sources at
      assets/snake-fallback-dark.svg and assets/snake-fallback-light.svg -->
 <picture>
@@ -239,5 +244,7 @@ Runs one spatial SEIRD epidemic model on six execution engines to compare parall
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
   <img alt="Contribution calendar for the last year, with a snake moving across it and eating each day that has contributions" src="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
 </picture>
+
+<img src="assets/ui/signal.svg" width="100%" alt="">
 
 <p align="center"><sub>Syed Hadi Hassan · Islamabad · <a href="https://www.linkedin.com/in/syed-hadi-hassan-098866253/">LinkedIn</a></sub></p>

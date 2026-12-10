@@ -1,5 +1,6 @@
 """Static graphics for the profile README: highlight tiles, project
-architecture plates, a section divider and a LinkedIn mark for badges.
+architecture plates and a LinkedIn mark for badges. The animated section
+divider is drawn by animations.py.
 
 PNGs are drawn at 2x and displayed at half width, so text stays sharp on
 high-density screens. All figures come from the project repositories.
@@ -147,20 +148,7 @@ for key, (title, stages) in PLATES.items():
             d.polygon([(ax1, ay), (ax1 - 9, ay - 6), (ax1 - 9, ay + 6)], fill=MUTED)
     save(im, f"{OUT}/projects/{key}.png")
 
-# ------------------------------------------------------------ section divider
-divider = (
-    '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="14" viewBox="0 0 800 14" '
-    'role="img" aria-label="section divider">'
-    '<line x1="0" y1="7" x2="380" y2="7" stroke="#7F8FA8" stroke-opacity="0.45" stroke-width="1"/>'
-    '<rect x="394" y="3" width="8" height="8" transform="rotate(45 398 7)" fill="none" '
-    'stroke="#6EA0E6" stroke-opacity="0.8" stroke-width="1.2"/>'
-    '<line x1="416" y1="7" x2="800" y2="7" stroke="#7F8FA8" stroke-opacity="0.45" stroke-width="1"/>'
-    "</svg>\n"
-)
 os.makedirs(f"{OUT}/ui", exist_ok=True)
-with open(f"{OUT}/ui/divider.svg", "w", encoding="utf-8", newline="\n") as fh:
-    fh.write(divider)
-print(f"{OUT}/ui/divider.svg", len(divider), "bytes")
 
 # ------------------------------------------- LinkedIn mark for a Shields badge
 # Simple Icons no longer ships the LinkedIn logo, so the badge carries its own
