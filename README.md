@@ -38,12 +38,14 @@ I learn by building: prototype, measure against a held-out baseline, then look c
 
 ## Engineering highlights
 
-<img src="assets/ui/highlights.png" width="100%" alt="Six highlight tiles: 86.2% XGBoost accuracy on EEG drowsiness (stratified 20% hold-out, 405 samples); 270 engineered EEG features; 6 models evaluated; 4 cooperating agents; 6,436 verse records indexed with MiniLM and FAISS; 12 months of industry experience.">
+<img src="assets/ui/highlights.png" width="100%" alt="Nine highlight tiles: 86.2% XGBoost accuracy on EEG drowsiness (stratified 20% hold-out, 405 samples); 270 engineered EEG features; 6 models evaluated; 4 cooperating agents; 6,436 verse records indexed with MiniLM and FAISS; 12.0x Numba speedup on a 2000 by 2000 SEIRD grid; 6 bit-identical parallel engines; 185 tests passing for the Mirage honeypot; 12 months of industry experience.">
 
 - **86.2% accuracy** — XGBoost on 270 hand-engineered EEG features, stratified 20% hold-out (405 samples, macro F1 0.86). Five other models were compared on the same split; the deep-learning runs are reported as exploratory. <sub>[repo](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem)</sub>
 - **Four-agent architecture** — a coordinator plans and routes work to research, analysis and memory agents over a logged message protocol, run through five documented test scenarios. <sub>[repo](https://github.com/Quantumcluse/multi-agent-chat-system-KRR)</sub>
 - **6,436 records indexed** for semantic search with MiniLM sentence embeddings and FAISS. <sub>[repo](https://github.com/Quantumcluse/Tadabbur)</sub>
 - **YOLOv8 benchmark** — nano vs medium: 170 ms vs 727 ms per image in a lab run, alongside OpenCV preprocessing and defect-detection pipelines. <sub>[repo](https://github.com/Quantumcluse/aipdd-cv-prototyping)</sub>
+- **12.0× speedup** — EpiGrid's Numba engine runs a 2000 × 2000 SEIRD epidemic grid in 7.3 ms per simulated day against an 87 ms NumPy baseline; six engines (sequential, threads, Numba, shared-memory processes, message passing, GPU) all produce bit-identical grids. <sub>[repo](https://github.com/Quantumcluse/epigrid-parallel-epidemic-simulator)</sub>
+- **185 tests passing** — Mirage, an adaptive deception honeypot with behavioral attacker scoring, tarpitting, timed firewall blocks and a signed, hash-chained evidence log, tested in CI on Linux. <sub>[repo](https://github.com/Quantumcluse/mirage-adaptive-deception-honeypot)</sub>
 - **12 months in industry** — a three-month AI/ML internship and nine months of C++ development on CAD software.
 
 <img src="assets/ui/divider.svg" width="100%" alt="">

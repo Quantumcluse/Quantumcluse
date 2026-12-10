@@ -64,6 +64,9 @@ TILES = [
     ("6", "MODELS EVALUATED", "RF, XGBoost, SVM, LR,\n1D CNN, CNN+LSTM"),
     ("4", "COOPERATING AGENTS", "coordinator routing research,\nanalysis and memory agents"),
     ("6,436", "VERSE RECORDS INDEXED", "MiniLM sentence embeddings\nsearched with FAISS"),
+    ("12.0×", "NUMBA SPEEDUP", "EpiGrid SEIRD on a 2000² grid,\nvs NumPy baseline (87 → 7.3 ms/day)"),
+    ("6", "PARALLEL ENGINES", "sequential, threads, Numba, processes,\nmessage passing, GPU: bit-identical"),
+    ("185", "TESTS PASSING", "Mirage deception honeypot,\nCI on Linux (Python 3.10 & 3.12)"),
     ("12 mo", "INDUSTRY EXPERIENCE", "AI/ML internship (3 mo)\nC++ CAD development (9 mo)"),
 ]
 TW, TH, GAP, COLS = 516, 236, 26, 3
