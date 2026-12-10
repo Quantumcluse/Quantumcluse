@@ -1,0 +1,7 @@
+# Keep text files LF in the repo and in the working copy, so generated
+# SVGs, scripts and the README stay byte-identical across platforms.
+* text=auto eol=lf
+
+*.png binary
+*.gif binary
+*.ttf binary
