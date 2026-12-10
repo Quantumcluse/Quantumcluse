@@ -270,6 +270,6 @@ Speech-to-text transcription built on OpenAI's Whisper models, for meetings, lec
   <img alt="Contribution calendar for the last year, with a snake moving across it and eating each day that has contributions" src="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
 </picture>
 
-<img src="assets/ui/life.svg" width="100%" alt="">
+<p align="center"><img src="assets/ui/donut.gif" width="390" alt="A spinning ASCII donut: a lit, rotating 3D torus drawn in text characters, after Andy Sloane's donut.c"></p>
 
 <p align="center"><sub>Syed Hadi Hassan · Islamabad · <a href="https://www.linkedin.com/in/syed-hadi-hassan-098866253/">LinkedIn</a></sub></p>
