@@ -98,6 +98,18 @@ PLATES = {
         ("search", ["FAISS top-k", "VADER filter"]),
         ("answer", ["verse + ref.", "Gemini reflection"]),
     ]),
+    "mirage": ("04 — ADAPTIVE DECEPTION", [
+        ("traffic", ["decoy sessions", "SYN probes"]),
+        ("profile", ["6 features", "logistic score"]),
+        ("respond", ["tarpit delay", "timed DROP"]),
+        ("evidence", ["hash chain", "ECDSA-signed"]),
+    ]),
+    "epigrid": ("05 — PARALLEL SIMULATION", [
+        ("model", ["SEIRD grid", "2000 × 2000"]),
+        ("decompose", ["row strips", "halo exchange"]),
+        ("engines", ["threads · Numba", "processes · MPI", "GPU (CuPy)"]),
+        ("result", ["Numba 12.0×", "bit-identical"]),
+    ]),
 }
 PW, PH = 1000, 350
 for key, (title, stages) in PLATES.items():
