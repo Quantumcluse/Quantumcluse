@@ -119,6 +119,32 @@ Finds Qur'anic verses that speak to how someone feels, described in their own wo
 <img src="https://img.shields.io/badge/Python-161B26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/Sentence%20Transformers-161B26?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Sentence Transformers"> <img src="https://img.shields.io/badge/FAISS-161B26?style=flat-square&logo=meta&logoColor=0467DF" alt="FAISS"> <img src="https://img.shields.io/badge/Gemini-161B26?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini"> <img src="https://img.shields.io/badge/NLTK%20VADER-161B26?style=flat-square" alt="NLTK VADER">
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Quantumcluse/mirage-adaptive-deception-honeypot"><img src="assets/projects/mirage.png" width="100%" alt="Pipeline: decoy sessions and SYN probes, six-feature logistic threat score, tarpit delay and timed DROP rules, hash-chained evidence with ECDSA-signed checkpoints"></a>
+
+### [Mirage](https://github.com/Quantumcluse/mirage-adaptive-deception-honeypot)
+
+An adaptive deception honeypot that profiles attackers, slows them down, then blocks them, and keeps evidence that can be verified offline.
+
+**Approach** — asyncio decoys (SSH, FTP, Telnet, HTTP) plus a passive SYN sensor feed a six-feature logistic score per source. Replies are tarpitted by `2.5 s × score`; attributed sources over the threshold get escalating, timed firewall `DROP` rules. Every event goes into a SHA-256 hash chain whose head is signed with a certificate from Mirage's own PKI.<br>
+**Result** — 185 unit and integration tests passing in CI on Linux; offline verifier, encrypted evidence archives, and passwords stored only as HMAC fingerprints. Dry-run by default.
+
+<img src="https://img.shields.io/badge/Python-161B26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/asyncio-161B26?style=flat-square" alt="asyncio"> <img src="https://img.shields.io/badge/OpenSSL%20PKI-161B26?style=flat-square&logo=openssl&logoColor=E7ECF4" alt="OpenSSL PKI"> <img src="https://img.shields.io/badge/iptables-161B26?style=flat-square&logo=linux&logoColor=FCC624" alt="iptables"> <img src="https://img.shields.io/badge/Network%20security-161B26?style=flat-square" alt="Network security">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Quantumcluse/epigrid-parallel-epidemic-simulator"><img src="assets/projects/epigrid.png" width="100%" alt="Pipeline: 2000 by 2000 SEIRD grid, row-strip decomposition with halo exchange, threaded, Numba, multiprocessing, MPI and GPU engines, Numba 12x speedup with bit-identical results"></a>
+
+### [EpiGrid](https://github.com/Quantumcluse/epigrid-parallel-epidemic-simulator)
+
+Runs one spatial SEIRD epidemic model on six execution engines to compare parallel and distributed computing techniques on the same problem.
+
+**Approach** — row-strip domain decomposition with halo exchange and collective reductions across sequential, threaded, Numba, shared-memory multiprocessing, message-passing and CuPy engines, plus an mpi4py script. A counter-based RNG makes every engine bit-identical to the sequential run. Live FastAPI + WebSocket dashboard.<br>
+**Result** — on a 2000 × 2000 grid: Numba 12.0× faster than the NumPy baseline (87 → 7.3 ms/day), message passing 3.1×. Built for a parallel & distributed computing course.
+
+<img src="https://img.shields.io/badge/Python-161B26?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/Numba-161B26?style=flat-square&logo=numba&logoColor=00A3E0" alt="Numba"> <img src="https://img.shields.io/badge/MPI-161B26?style=flat-square" alt="MPI"> <img src="https://img.shields.io/badge/CuPy%20%2F%20CUDA-161B26?style=flat-square&logo=nvidia&logoColor=76B900" alt="CuPy / CUDA"> <img src="https://img.shields.io/badge/FastAPI-161B26?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI">
+</td>
+<td width="50%" valign="top">
 
 ### Also on GitHub
 
@@ -179,7 +205,7 @@ Finds Qur'anic verses that speak to how someone feels, described in their own wo
 </tr>
 <tr>
 <td width="22%" valign="top"><b>Backend & APIs</b></td>
-<td><img src="https://img.shields.io/badge/FastAPI-161B26?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-161B26?style=flat-square&logo=flask&logoColor=3BABC3" alt="Flask"> <img src="https://img.shields.io/badge/Django-161B26?style=flat-square&logo=django&logoColor=44B78B" alt="Django"> <img src="https://img.shields.io/badge/Node.js-1F5FAF?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"> <img src="https://img.shields.io/badge/Express-1F5FAF?style=flat-square&logo=express&logoColor=E7ECF4" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-1F5FAF?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"> <img src="https://img.shields.io/badge/PostgreSQL-161B26?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-161B26?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL"> <img src="https://img.shields.io/badge/Redis-161B26?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"> <img src="https://img.shields.io/badge/JWT-1F5FAF?style=flat-square&logo=jsonwebtokens&logoColor=E7ECF4" alt="JWT"><br><sub>REST APIs · authentication & RBAC · API integration · backend architecture</sub></td>
+<td><img src="https://img.shields.io/badge/FastAPI-1F5FAF?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-161B26?style=flat-square&logo=flask&logoColor=3BABC3" alt="Flask"> <img src="https://img.shields.io/badge/Django-161B26?style=flat-square&logo=django&logoColor=44B78B" alt="Django"> <img src="https://img.shields.io/badge/Node.js-1F5FAF?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js"> <img src="https://img.shields.io/badge/Express-1F5FAF?style=flat-square&logo=express&logoColor=E7ECF4" alt="Express"> <img src="https://img.shields.io/badge/MongoDB-1F5FAF?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"> <img src="https://img.shields.io/badge/PostgreSQL-161B26?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-161B26?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL"> <img src="https://img.shields.io/badge/Redis-161B26?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis"> <img src="https://img.shields.io/badge/JWT-1F5FAF?style=flat-square&logo=jsonwebtokens&logoColor=E7ECF4" alt="JWT"><br><sub>REST APIs · authentication & RBAC · API integration · backend architecture</sub></td>
 </tr>
 <tr>
 <td width="22%" valign="top"><b>Data</b></td>
