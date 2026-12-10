@@ -26,13 +26,7 @@ I'm equally interested in the engineering that makes AI usable — backend servi
 
 I learn by building: prototype, measure against a held-out baseline, then look closely at where it breaks. Alongside LLM and agent work, I've been prototyping computer vision pipelines — OpenCV preprocessing and YOLO model benchmarking.
 
-<table>
-<tr>
-<td><sub>STUDYING</sub><br>BS Artificial Intelligence<br><sub>Air University · 2023 – 2027</sub></td>
-<td><sub>FOCUS</sub><br>LLM applications · agentic AI<br><sub>RAG · deep learning · computer vision</sub></td>
-<td><sub>BASED IN</sub><br>Islamabad, Pakistan<br><sub>UTC+5</sub></td>
-</tr>
-</table>
+<img src="assets/ui/about.png" width="100%" alt="Studying: BS Artificial Intelligence, Air University, 2023 to 2027. Focus: LLM apps and agentic AI; RAG, deep learning and computer vision. Based in: Islamabad, Pakistan, UTC+5.">
 
 <img src="assets/ui/divider.svg" width="100%" alt="">
 
@@ -75,6 +69,19 @@ Three-month internship in AI/ML development.
 </td>
 </tr>
 </table>
+
+<img src="assets/ui/divider.svg" width="100%" alt="">
+
+## Activity
+
+<!-- Rendered daily by .github/workflows/snake.yml onto the `output` branch.
+     Fallback if the workflow is disabled: point both sources at
+     assets/snake-fallback-dark.svg and assets/snake-fallback-light.svg -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
+  <img alt="Contribution calendar for the last year, with a snake moving across it and eating each day that has contributions" src="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
+</picture>
 
 <img src="assets/ui/divider.svg" width="100%" alt="">
 
@@ -264,19 +271,6 @@ Speech-to-text transcription built on OpenAI's Whisper models, for meetings, lec
 <td><sub>C++ · CAD software · computational geometry · topology · debugging large existing codebases</sub></td>
 </tr>
 </table>
-
-<img src="assets/ui/divider.svg" width="100%" alt="">
-
-## Activity
-
-<!-- Rendered daily by .github/workflows/snake.yml onto the `output` branch.
-     Fallback if the workflow is disabled: point both sources at
-     assets/snake-fallback-dark.svg and assets/snake-fallback-light.svg -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
-  <img alt="Contribution calendar for the last year, with a snake moving across it and eating each day that has contributions" src="https://raw.githubusercontent.com/Quantumcluse/Quantumcluse/output/snake-light.svg">
-</picture>
 
 <img src="assets/ui/footer.gif" width="100%" alt="Two demo effects taking turns: blue pixel flames in the style of the PlayStation Doom fire burn and die out, then a demoscene starfield rushes past before the fire relights.">
 
