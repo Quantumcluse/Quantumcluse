@@ -29,4 +29,4 @@ fetch SpaceGrotesk-VF.ttf         "spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf"
 python assets/src/cards.py "$FONT_DIR" assets
 python assets/src/animations.py assets
 python assets/src/banner_gif.py "$FONT_DIR" assets/banner/banner.gif
-python assets/src/donut_gif.py "$FONT_DIR" assets/ui/donut.gif
+python assets/src/footer_gif.py assets/ui/footer.gif
