@@ -69,6 +69,9 @@ TILES = [
     ("6", "PARALLEL ENGINES", "sequential, threads, Numba, processes,\nmessage passing, GPU: bit-identical"),
     ("185", "TESTS PASSING", "Mirage deception honeypot,\nCI on Linux (Python 3.10 & 3.12)"),
     ("6", "MODELS EVALUATED", "RF, XGBoost, SVM, LR,\n1D CNN, CNN+LSTM"),
+    ("3 mo", "AGENTIC AI FOR SECURITY", "LangChain agents and n8n workflows,\nSiber Koza International"),
+    ("4", "DECOY SERVICES", "SSH, FTP, Telnet and HTTP decoys\nfeeding Mirage's threat score"),
+    ("170 ms", "YOLOV8N PER IMAGE", "vs 727 ms for YOLOv8m,\nmeasured in a lab benchmark"),
 ]
 TW, TH, GAP, COLS = 516, 236, 26, 3
 rows = (len(TILES) + COLS - 1) // COLS
