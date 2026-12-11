@@ -22,7 +22,7 @@ I'm Syed Hadi Hassan, a final-year BS Artificial Intelligence student at Air Uni
 
 My work so far spans classical machine learning and deep learning — feature engineering and model comparison on EEG signals, CNN and CNN-LSTM architectures — and the parts of AI built around language: retrieval, embeddings and agents. I've built a multi-agent system in which a coordinator plans each query and delegates to research, analysis and memory agents, and a retrieval engine that matches a free-text prompt to verses using sentence embeddings and FAISS. The direction I'm heading in is LLM application development: retrieval-augmented generation, agentic workflows with tool use and memory, and the evaluation that tells you whether either is working.
 
-I'm equally interested in the engineering that makes AI usable — backend services, APIs, deployment and MLOps. I've built a JWT-authenticated Node.js / MongoDB backend with role-based access control, and I spent nine months as a C++ developer on ZCAD at Zixel in Shanghai, working on its piping module and automatic pipe routing inside a large existing codebase.
+I'm equally interested in the engineering that makes AI usable — backend services, APIs, deployment and MLOps. I've built a JWT-authenticated Node.js / MongoDB backend with role-based access control, and I spent nine months as a C++ developer on ZCAD at Zixel in Shanghai, working on its piping module and automatic pipe routing inside a large existing codebase. Before that, as an intern at Siber Koza International, I built agentic AI for cybersecurity: LangChain agents and n8n workflows.
 
 I learn by building: prototype, measure against a held-out baseline, then look closely at where it breaks. Alongside LLM and agent work, I've been prototyping computer vision pipelines — OpenCV preprocessing and YOLO model benchmarking.
 
@@ -32,15 +32,19 @@ I learn by building: prototype, measure against a held-out baseline, then look c
 
 ## Engineering highlights
 
-<img src="assets/ui/highlights.png" width="100%" alt="Nine highlight tiles: 86.2% XGBoost accuracy on EEG drowsiness (stratified 20% hold-out, 405 samples); 270 engineered EEG features; 9 months of C++ CAD development on ZCAD at Zixel, Shanghai: piping module and automatic pipe routing; 4 cooperating agents; 6,436 verse records indexed with MiniLM and FAISS; 12.0x Numba speedup on a 2000 by 2000 SEIRD grid; 6 bit-identical parallel engines; 185 tests passing for the Mirage honeypot; 6 models evaluated.">
+<img src="assets/ui/highlights.png" width="100%" alt="Twelve highlight tiles: 86.2% XGBoost accuracy on EEG drowsiness (stratified 20% hold-out, 405 samples); 270 engineered EEG features; 9 months of C++ CAD development on ZCAD at Zixel, Shanghai: piping module and automatic pipe routing; 4 cooperating agents; 6,436 verse records indexed with MiniLM and FAISS; 12.0x Numba speedup on a 2000 by 2000 SEIRD grid; 6 bit-identical parallel engines; 185 tests passing for the Mirage honeypot; 6 models evaluated; 3 months of agentic AI for cybersecurity at Siber Koza International with LangChain agents and n8n workflows; 4 decoy services (SSH, FTP, Telnet, HTTP) feeding Mirage's threat score; 170 ms per image for YOLOv8n against 727 ms for YOLOv8m.">
 
 - **9 months of C++ CAD development** — on ZCAD at Zixel, Shanghai: the piping module, automatic pipe routing and state-machine logic, built on Parasolid, ZGM services, Qt and CMake. Plus a three-month AI/ML internship: 12 months in industry overall.
+- **Agentic AI for cybersecurity** — three months at Siber Koza International building LLM agents with LangChain and automating security workflows in n8n.
 - **86.2% accuracy** — XGBoost on 270 hand-engineered EEG features, stratified 20% hold-out (405 samples, macro F1 0.86). Five other models were compared on the same split; the deep-learning runs are reported as exploratory. <sub>[repo](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem)</sub>
 - **Four-agent architecture** — a coordinator plans and routes work to research, analysis and memory agents over a logged message protocol, run through five documented test scenarios. <sub>[repo](https://github.com/Quantumcluse/multi-agent-chat-system-KRR)</sub>
 - **6,436 records indexed** for semantic search with MiniLM sentence embeddings and FAISS. <sub>[repo](https://github.com/Quantumcluse/Tadabbur)</sub>
 - **YOLOv8 benchmark** — nano vs medium: 170 ms vs 727 ms per image in a lab run, alongside OpenCV preprocessing and defect-detection pipelines. <sub>[repo](https://github.com/Quantumcluse/aipdd-cv-prototyping)</sub>
 - **12.0× speedup** — EpiGrid's Numba engine runs a 2000 × 2000 SEIRD epidemic grid in 7.3 ms per simulated day against an 87 ms NumPy baseline; six engines (sequential, threads, Numba, shared-memory processes, message passing, GPU) all produce bit-identical grids. <sub>[repo](https://github.com/Quantumcluse/epigrid-parallel-epidemic-simulator)</sub>
+- **3.1× message-passing speedup** — EpiGrid's distributed engine on the same 2000 × 2000 grid (87 → 28.2 ms per simulated day), with halo exchange between row strips and every checksum matching the sequential run. <sub>[repo](https://github.com/Quantumcluse/epigrid-parallel-epidemic-simulator)</sub>
 - **185 tests passing** — Mirage, an adaptive deception honeypot with behavioral attacker scoring, tarpitting, timed firewall blocks and a signed, hash-chained evidence log, tested in CI on Linux. <sub>[repo](https://github.com/Quantumcluse/mirage-adaptive-deception-honeypot)</sub>
+- **Verifiable evidence chain** — Mirage logs every event into a SHA-256 hash chain with ECDSA-signed checkpoints from its own PKI, checked by an offline verifier; passwords are stored only as HMAC fingerprints. <sub>[repo](https://github.com/Quantumcluse/mirage-adaptive-deception-honeypot)</sub>
+- **Three-role access control** — AI-Genius, an Express / MongoDB backend with JWT access and refresh tokens and admin, premium and free tiers. <sub>[repo](https://github.com/Quantumcluse/AI-Genius)</sub>
 
 <img src="assets/ui/divider.svg" width="100%" alt="">
 
@@ -64,12 +68,16 @@ C++ developer on <b>ZCAD</b>, Zixel's CAD product; my longest role so far.<br>
 </tr>
 <tr>
 <td width="30%" valign="top">
-<b>AI/ML Intern</b><br>
+<b>AI/ML Intern · Agentic AI</b><br>
 Siber Koza International<br>
-<sub>Jul 2025 – Sep 2025</sub>
+<sub>Jul 2025 – Sep 2025 · 3 months</sub>
 </td>
 <td valign="top">
-Three-month internship in AI/ML development.
+Built agentic AI systems for <b>cybersecurity</b> use cases.<br>
+• Built LLM agents in LangChain: prompt chains, tool and function calling, and memory, applied to security tasks.<br>
+• Automated security workflows in n8n, putting LLM steps between triggers, data sources and the services they act on.<br>
+• Designed how agents plan a task, call tools and hand structured results back to the rest of the workflow.<br>
+<img src="https://img.shields.io/badge/LangChain-1F5FAF?style=flat-square&logo=langchain&logoColor=E7ECF4" alt="LangChain"> <img src="https://img.shields.io/badge/n8n-1F5FAF?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n"> <img src="https://img.shields.io/badge/LLM%20agents-1F5FAF?style=flat-square" alt="LLM agents"> <img src="https://img.shields.io/badge/Tool%20calling-1F5FAF?style=flat-square" alt="Tool calling"> <img src="https://img.shields.io/badge/Python-1F5FAF?style=flat-square&logo=python&logoColor=E7ECF4" alt="Python"> <img src="https://img.shields.io/badge/Cybersecurity-1F5FAF?style=flat-square" alt="Cybersecurity">
 </td>
 </tr>
 </table>
@@ -223,7 +231,7 @@ Speech-to-text transcription built on OpenAI's Whisper models, for meetings, lec
 </tr>
 <tr>
 <td width="22%" valign="top"><b>Agentic AI & orchestration</b></td>
-<td><img src="https://img.shields.io/badge/LangChain-161B26?style=flat-square&logo=langchain&logoColor=7FC8FF" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-161B26?style=flat-square&logo=langgraph&logoColor=7FC8FF" alt="LangGraph"> <img src="https://img.shields.io/badge/LlamaIndex-161B26?style=flat-square" alt="LlamaIndex"> <img src="https://img.shields.io/badge/CrewAI-161B26?style=flat-square&logo=crewai&logoColor=FF5A50" alt="CrewAI"> <img src="https://img.shields.io/badge/AutoGen-161B26?style=flat-square" alt="AutoGen"> <img src="https://img.shields.io/badge/Semantic%20Kernel-161B26?style=flat-square" alt="Semantic Kernel"> <img src="https://img.shields.io/badge/Model%20Context%20Protocol-161B26?style=flat-square&logo=modelcontextprotocol&logoColor=E7ECF4" alt="Model Context Protocol"> <img src="https://img.shields.io/badge/DSPy-161B26?style=flat-square" alt="DSPy"><br><sub>multi-agent systems · agentic workflows · tool-using agents · agent memory · planning & reasoning · workflow orchestration · human-in-the-loop</sub></td>
+<td><img src="https://img.shields.io/badge/LangChain-161B26?style=flat-square&logo=langchain&logoColor=7FC8FF" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-161B26?style=flat-square&logo=langgraph&logoColor=7FC8FF" alt="LangGraph"> <img src="https://img.shields.io/badge/LlamaIndex-161B26?style=flat-square" alt="LlamaIndex"> <img src="https://img.shields.io/badge/CrewAI-161B26?style=flat-square&logo=crewai&logoColor=FF5A50" alt="CrewAI"> <img src="https://img.shields.io/badge/AutoGen-161B26?style=flat-square" alt="AutoGen"> <img src="https://img.shields.io/badge/Semantic%20Kernel-161B26?style=flat-square" alt="Semantic Kernel"> <img src="https://img.shields.io/badge/Model%20Context%20Protocol-161B26?style=flat-square&logo=modelcontextprotocol&logoColor=E7ECF4" alt="Model Context Protocol"> <img src="https://img.shields.io/badge/DSPy-161B26?style=flat-square" alt="DSPy"> <img src="https://img.shields.io/badge/n8n-161B26?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n"><br><sub>multi-agent systems · agentic workflows · tool-using agents · agent memory · planning & reasoning · workflow orchestration · human-in-the-loop</sub></td>
 </tr>
 <tr>
 <td width="22%" valign="top"><b>RAG & vector search</b></td>
