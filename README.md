@@ -36,7 +36,7 @@ I learn by building: prototype, measure against a held-out baseline, then look c
 
 - **9 months of C++ CAD development** — on ZCAD at Zixel, Shanghai: the piping module, automatic pipe routing and state-machine logic, built on Parasolid, ZGM services, Qt and CMake. Plus a three-month AI/ML internship: 12 months in industry overall.
 - **Agentic AI for cybersecurity** — three months at Siber Koza International building LLM agents with LangChain and automating security workflows in n8n.
-- **86.2% accuracy** — XGBoost on 270 hand-engineered EEG features, stratified 20% hold-out (405 samples, macro F1 0.86). Five other models were compared on the same split; the deep-learning runs are reported as exploratory. <sub>[repo](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem)</sub>
+- **86.2% accuracy** — XGBoost on 270 hand-engineered EEG features, stratified 20% hold-out (405 samples, macro F1 0.86). Five other models were compared on the same split; the deep-learning runs are reported as exploratory. <sub>[repo](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-System)</sub>
 - **Four-agent architecture** — a coordinator plans and routes work to research, analysis and memory agents over a logged message protocol, run through five documented test scenarios. <sub>[repo](https://github.com/Quantumcluse/multi-agent-chat-system-KRR)</sub>
 - **6,436 records indexed** for semantic search with MiniLM sentence embeddings and FAISS. <sub>[repo](https://github.com/Quantumcluse/Tadabbur)</sub>
 - **YOLOv8 benchmark** — nano vs medium: 170 ms vs 727 ms per image in a lab run, alongside OpenCV preprocessing and defect-detection pipelines. <sub>[repo](https://github.com/Quantumcluse/aipdd-cv-prototyping)</sub>
@@ -128,9 +128,9 @@ Runs one spatial SEIRD epidemic model on six execution engines to compare parall
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem"><img src="assets/projects/drowsiness.png" width="100%" alt="Pipeline: 30-channel EEG, time-domain and band-power features (270), six models, XGBoost 86.2% on held-out data"></a>
+<a href="https://github.com/Quantumcluse/Driver-Drowsiness-Detection-System"><img src="assets/projects/drowsiness.png" width="100%" alt="Pipeline: 30-channel EEG, time-domain and band-power features (270), six models, XGBoost 86.2% on held-out data"></a>
 
-### [Driver Drowsiness Detection](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-Syestem)
+### [Driver Drowsiness Detection](https://github.com/Quantumcluse/Driver-Drowsiness-Detection-System)
 
 Classifies alert vs. drowsy states from brain activity rather than camera footage.
 
