@@ -1,4 +1,4 @@
-"""Static graphics for the profile README: highlight tiles, project
+"""Static graphics for the profile README: about tiles, project
 architecture plates and a LinkedIn mark for badges. The animated section
 divider is drawn by animations.py.
 
@@ -58,35 +58,8 @@ def save(im, path):
     print(path, f"{im.size[0]}x{im.size[1]} (shown at {im.size[0] // 2}px)", os.path.getsize(path), "bytes")
 
 
-# ------------------------------------------------------------ highlight tiles
-TILES = [
-    ("86.2%", "XGBOOST ACCURACY", "EEG drowsiness, stratified 20%\nhold-out (405 samples)"),
-    ("270", "ENGINEERED FEATURES", "time-domain statistics + Welch\nband power over 30 EEG channels"),
-    ("9 mo", "C++ CAD DEVELOPMENT", "piping module and automatic pipe\nrouting in ZCAD, Zixel Shanghai"),
-    ("4", "COOPERATING AGENTS", "coordinator routing research,\nanalysis and memory agents"),
-    ("6,436", "VERSE RECORDS INDEXED", "MiniLM sentence embeddings\nsearched with FAISS"),
-    ("12.0×", "NUMBA SPEEDUP", "EpiGrid SEIRD on a 2000² grid,\nvs NumPy baseline (87 → 7.3 ms/day)"),
-    ("6", "PARALLEL ENGINES", "sequential, threads, Numba, processes,\nmessage passing, GPU: bit-identical"),
-    ("185", "TESTS PASSING", "Mirage deception honeypot,\nCI on Linux (Python 3.10 & 3.12)"),
-    ("6", "MODELS EVALUATED", "RF, XGBoost, SVM, LR,\n1D CNN, CNN+LSTM"),
-    ("3 mo", "AGENTIC AI FOR SECURITY", "LangChain agents and n8n workflows,\nSiber Koza International"),
-    ("4", "DECOY SERVICES", "SSH, FTP, Telnet and HTTP decoys\nfeeding Mirage's threat score"),
-    ("170 ms", "YOLOV8N PER IMAGE", "vs 727 ms for YOLOv8m,\nmeasured in a lab benchmark"),
-]
-TW, TH, GAP, COLS = 516, 236, 26, 3
-rows = (len(TILES) + COLS - 1) // COLS
-im = Image.new("RGBA", (COLS * TW + (COLS - 1) * GAP + 2 * M, rows * TH + (rows - 1) * GAP + 2 * M), (0, 0, 0, 0))
-for n, (big, label, ctx) in enumerate(TILES):
-    x, y = M + (n % COLS) * (TW + GAP), M + (n // COLS) * (TH + GAP)
-    hazy_box(im, [x, y, x + TW - 1, y + TH - 1], 18, CARD, LINE, spread=16, strength=235)
-    d = ImageDraw.Draw(im)
-    d.text((x + 34, y + 22), big, font=SERIF(92), fill=OFF)
-    d.text((x + 36, y + 128), label, font=MONO_M(19), fill=MOSS)
-    d.multiline_text((x + 36, y + 160), ctx, font=SANS(21), fill=MUTED, spacing=6)
-save(im, f"{OUT}/ui/highlights.png")
-
 # ------------------------------------------------------- about tiles
-# Same card as the highlight tiles; the value is a phrase, so it is set smaller.
+TW, GAP, COLS = 516, 26, 3
 ABOUT = [
     ("BS Artificial Intelligence", "STUDYING", "Air University · 2023 – 2027"),
     ("LLM apps · agentic AI", "FOCUS", "RAG · deep learning · computer vision"),
