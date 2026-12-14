@@ -149,6 +149,12 @@ PLATES = {
         ("model", ["Whisper"]),
         ("output", ["text transcript"]),
     ]),
+    "rarity-labs": ("08 — OFFLINE CONTENT PIPELINE", [
+        ("sources", ["Wiki pageviews", "curated facts"]),
+        ("build", ["Python pipeline", "validation"]),
+        ("content", ["4 answer pools", "JSON packs"]),
+        ("play", ["React + TS", "golden tests"]),
+    ]),
 }
 PW, PH = 1000, 350
 for key, (title, stages) in PLATES.items():
